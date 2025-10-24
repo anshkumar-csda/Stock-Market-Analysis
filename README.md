@@ -17,23 +17,6 @@ It contains exploratory data analysis (EDA), visualizations, feature engineering
 4. Create simple features and build a baseline model to predict next-day Close price using Linear Regression.
 5. Provide clear explanations so a reviewer (internship interviewer) can follow your thought process.
 
-## How to run
-1. Create a virtual environment (recommended):
-   ```bash
-   python -m venv venv
-   source venv/bin/activate      # macOS / Linux
-   venv\Scripts\activate       # Windows
-   ```
-2. Install requirements:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Open the notebook:
-   ```bash
-   jupyter notebook stock_analysis.ipynb
-   ```
-4. Run cells in order.
-
-## Notes
-- The notebook is written to be clear and teachable for an internship demonstration.
-- Replace `stocks.csv` with any other stock dataset (with Date, Open, High, Low, Close, Volume) and the notebook will adapt.
+## Author 
+Ansh Kumar 
+Guru Nanak Dev University, Amritsar 
