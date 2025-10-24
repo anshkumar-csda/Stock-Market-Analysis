@@ -7,7 +7,6 @@ It contains exploratory data analysis (EDA), visualizations, feature engineering
 - `stock_analysis.ipynb` — Jupyter Notebook with step-by-step analysis and charts.
 - `stocks.csv` — The dataset used (copied from the uploaded file).
 - `requirements.txt` — Python libraries needed to run the notebook.
-- `summary_report.txt` — Short summary of findings and insights.
 - `README.md` — This file.
 
 ## Goals
@@ -18,5 +17,5 @@ It contains exploratory data analysis (EDA), visualizations, feature engineering
 5. Provide clear explanations so a reviewer (internship interviewer) can follow your thought process.
 
 ## Author 
-Ansh Kumar 
+Ansh Kumar ;
 Guru Nanak Dev University, Amritsar 
